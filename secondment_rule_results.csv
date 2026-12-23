@@ -1,0 +1,10 @@
+﻿rank,location,days,expected,actual,passed,accommodation,country_category,exception_120,sick_days,sick_approved
+8,inside,12,4800.0,4800.0,True,,,,,
+10,inside,12,3600.0,3600.0,True,housing,,,,
+10,inside,12,1800.0,1800.0,True,housing_food,,,,
+14,outside,10,18600.0,18600.0,True,,A,,,
+5,outside,10,,,True,,,,,
+7,inside,70,28000.0,28000.0,True,,,,,
+7,inside,100,40000.0,40000.0,True,,,True,,
+9,inside,30,12000.0,12000.0,True,,,,25.0,True
+9,inside,30,,,True,,,,5.0,
