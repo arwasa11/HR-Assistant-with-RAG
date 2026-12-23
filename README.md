@@ -52,4 +52,4 @@ The notebook also contains a golden dataset (14 cases) and an LLM judge (Section
 - Deploy with a permanent link.
 
 ## Acknowledgment
-This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at [SDAIA Academy](https://github.com/SDAIAAcademy).
+This project was developed as part of the Developing Generative AI Solutions training program at [SDAIA Academy](https://github.com/SDAIAAcademy).
